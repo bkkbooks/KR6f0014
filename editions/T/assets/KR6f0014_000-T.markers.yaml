@@ -29,6 +29,7 @@ markers:
   - {type: punctuation, offset: 0, content: '3', id: KR6f0014_T_000-bkkpn22}
   - {type: punctuation, offset: 0, content: ']', id: KR6f0014_T_000-bkkpn23}
   - {type: line-break, offset: 0, content: '', id: KR6f0014_T_000-0015a03, ed: T, 'n': 0015a03}
+  - {type: voice, offset: 0, length: 0, name: note, id: n1}
   - {type: variant, offset: 3, length: 1, content: 序, 元: 序出注本}
   - {type: line-break, offset: 4, content: '', id: KR6f0014_T_000-0015a04, ed: T, 'n': 0015a04}
   - {type: line-break, offset: 4, content: '', id: KR6f0014_T_000-0015a05, ed: T, 'n': 0015a05}
@@ -170,4 +171,4 @@ markers:
   - {type: line-break, offset: 355, content: '', id: KR6f0014_T_000-0015b02, ed: T, 'n': 0015b02}
   body: []
   back: []
-hash: sha256:6be11e95b20aeae963f82265b2da702e1abf535978f72ac1836aa2d3cbdf86ef
+hash: sha256:f055c748ae9cb4abcf15d8c80fb0db7d2777988f79a7eb531b6da7693f1810f6
